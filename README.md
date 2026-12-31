@@ -15,7 +15,7 @@ An unofficial Vietnamese fan translation of **Zero Wing** (Sega Mega Drive, Retr
 
 ### How to apply
 1. Use your own legally obtained copy of the ROM. **No ROM is provided here.**
-2. Apply `zero_wing_viet_co_dau.ips` to the **original, unpatched** ROM with [Flips](https://github.com/Alcaro/Flips) or Lunar IPS.
+2. Apply `zero_wing_vietnamese.ips` to the **original, unpatched** ROM with [Flips](https://github.com/Alcaro/Flips) or Lunar IPS.
 3. Run it in a Mega Drive / Genesis emulator.
 
 ### How it works
@@ -41,7 +41,7 @@ Bản Việt hóa không chính thức của **Zero Wing** (Sega Mega Drive, b�
 
 ### Cách cài
 1. Dùng bản ROM bạn sở hữu hợp pháp. **Kho này không kèm ROM.**
-2. Áp `zero_wing_viet_co_dau.ips` vào **ROM gốc chưa patch** bằng [Flips](https://github.com/Alcaro/Flips) hoặc Lunar IPS.
+2. Áp `zero_wing_vietnamese.ips` vào **ROM gốc chưa patch** bằng [Flips](https://github.com/Alcaro/Flips) hoặc Lunar IPS.
 3. Chạy bằng giả lập Mega Drive / Genesis.
 
 ### Cách hoạt động
@@ -50,7 +50,7 @@ Bản Việt hóa không chính thức của **Zero Wing** (Sega Mega Drive, b�
 - Kích thước ROM và checksum trong header đã được cập nhật.
 
 ### Tình trạng
-Đã thử trên giả lập (Genesis Plus GX): đoạn mở đầu (một số cảnh), màn tiêu đề, Cài đặt và vào game.
+Đã thử trên giả lập: đoạn mở đầu (một số cảnh), màn tiêu đề, Cài đặt và vào game.
 
 Chưa thử: các màn `CONTINUE`, `CREDIT`, `FREE PLAY`, `ORIGINAL GAME`, chơi trọn game và máy thật.
 
